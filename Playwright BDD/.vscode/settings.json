@@ -1,0 +1,10 @@
+{
+  "cucumberautocomplete.steps": [
+    "tests/steps/**/*.js"
+  ],
+  "cucumberautocomplete.syncfeatures": "tests/features/**/*.feature",
+  "cucumberautocomplete.glue": [
+    "tests/steps"
+  ],
+  "cucumberautocomplete.strictGherkinCompletion": false
+}
